@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>家族の形別 年末調整の紙 記入チェックシート</title>
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--text:#1e2430;--sub:#58606e;--line:#d5dce6;--main:#1f3a68;--accent:#f28c28;--ok:#1b7a3d;--hd:#1a5d8c;--warn:#b23b1e;--warnbg:#fff6f2}
+@media (prefers-color-scheme: dark){:root{--bg:#12161d;--card:#1b212b;--text:#e8ecf2;--sub:#a3acba;--line:#323b49;--main:#8db4e8;--accent:#f5a04d;--ok:#6cd391;--hd:#8db4e8;--warn:#f08f72;--warnbg:#2a1d1a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+header{background:#1f3a68;color:#fff;padding:28px 16px}
+@media (prefers-color-scheme: dark){header{background:#243249}}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+header .tag{display:inline-block;background:#f28c28;color:#fff;font-weight:700;font-size:.85rem;border-radius:999px;padding:2px 12px;margin-bottom:8px}
+h1{margin:0 0 6px;font-size:1.6rem;line-height:1.4}
+header p{margin:0;opacity:.92}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 16px}
+nav a{white-space:nowrap;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.92rem}
+section{padding:28px 0 8px;scroll-margin-top:56px}
+h2{font-size:1.35rem;border-left:6px solid var(--accent);padding-left:10px;margin:0 0 10px;line-height:1.4}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0;color:var(--sub);font-size:.95rem}
+.note strong{color:var(--text)}
+.note.warn{border-color:var(--warn);background:var(--warnbg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0}
+.card h3{margin:0 0 6px;font-size:1.1rem;line-height:1.5;color:var(--hd)}
+.papers{font-size:.93rem;color:var(--sub);margin:0 0 6px}
+.papers b{color:var(--text)}
+a.dl,button.reset{display:inline-block;font:inherit;font-size:.95rem;padding:9px 16px;border-radius:8px;border:0;background:var(--ok);color:#fff;cursor:pointer;text-decoration:none;margin:4px 8px 4px 0}
+@media (prefers-color-scheme: dark){a.dl{background:#2c7a4b}}
+button.reset{background:transparent;color:var(--text);border:1px solid var(--line)}
+ul.chk{list-style:none;padding:0;margin:0}
+ul.chk li{padding:.45em .2em;border-bottom:1px solid var(--line)}
+ul.chk li:last-child{border-bottom:0}
+ul.chk label{display:flex;gap:.6em;align-items:flex-start;cursor:pointer}
+ul.chk input{margin-top:.38em;width:1.15em;height:1.15em;flex:none}
+ul.chk input:checked + span{color:var(--sub);text-decoration:line-through;text-decoration-thickness:1px}
+.progress{position:sticky;top:52px;z-index:4;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:10px 0;font-size:.95rem;display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between}
+p.cl{margin:0 0 .4em;color:var(--sub);font-size:.93rem}
+.tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:var(--sub);font-weight:700}
+td.k{font-weight:700;width:34%}
+td.src a{font-size:.82rem;color:var(--main);white-space:nowrap}
+ul.links{list-style:none;padding:0;margin:0}
+ul.links li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+ul.links a{color:var(--main);font-weight:700}
+ul.links small{display:block;color:var(--sub);word-break:break-all}
+footer{padding:28px 0 60px;color:var(--sub);font-size:.9rem}
+.std{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--text)}
+@media (max-width:480px){h1{font-size:1.35rem}th,td{padding:7px 8px}.progress{top:48px}}
+/* スマホでは表を縦積みにする（左列が細くなり1〜2文字ずつ折り返したため。2026-12-23 実ブラウザ確認で修正） */
+@media (max-width:600px){.tbl table,.tbl tbody,.tbl tr,.tbl td{display:block;width:auto}.tbl tr:first-child{display:none}.tbl tr{border-bottom:1px solid var(--line);padding:8px 0}.tbl tr:last-child{border-bottom:0}.tbl td{border:0;padding:2px 12px}td.k{width:auto;color:var(--hd)}td.src a{font-size:.85rem}}
+@media print{header,nav,.btns,.progress{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="tag">読者特典（4点）</span>
+<h1>家族の形別 年末調整の紙 記入チェックシート</h1>
+<p>『マンガでわかる 会社員の節税【家族別】独身・共働き・子育て・親の扶養』の補足資料（令和8年分＝2026年分の所得税・確認日 2026年12月22日）</p>
+</div></header>
+<nav><div class="wrap"><a href="#pdf">PDF</a><a href="#family">① 家族の形別</a><a href="#table">② 数字の早見表</a><a href="#cal">③ 1年のカレンダー</a><a href="#contact">④ 確認先</a></div></nav>
+<main class="wrap">
+
+<section id="top">
+<div class="note warn"><strong>はじめにお読みください。</strong>著者は税理士ではありません。この特典は本書の補足資料で、一般的な情報です。個別の税務相談ではありません。ご自身の場合にどうなるかは、税務署か国税の電話相談センターで確かめてください。数字は令和8年分（2026年分）の所得税のもので、2026年12月22日に国税庁などの公式の資料で確かめました。住民税と社会保険は扱っていません。</div>
+<div class="note">数字はすべて例で、収入が給与だけの場合の目安を含みます。「最大」「70歳以上」「19〜22歳」「所得か収入か」などの条件を、数字の横に書いています。条件が合うかどうかの判断は、税務署か国税の電話相談センターで確かめてください。</div>
+</section>
+
+<section id="pdf">
+<h2>書き込み用のPDF（A4）</h2>
+<p>印刷して、ペンで書き込むシートです。①家族の形別 記入チェックシート、②令和8年分の数字 早見表、③1年のカレンダー、④確認先の一覧の4点が入っています（A4・6ページ）。</p>
+<div class="btns"><a class="dl" href="files/bonus_worksheet.pdf" download>チェックシート（PDF）をダウンロード</a></div>
+</section>
+
+<section id="family">
+<h2>① 家族の形別 記入チェックシート</h2>
+<p>当てはまる形だけ見てください。会社に出す紙を書くときに、上から順に確かめます。紙の名前は本書第7章と同じです。</p>
+<div class="progress"><span>チェック済み：<strong id="done">0</strong></span><button class="reset" type="button" id="reset">チェックをすべて外す</button></div>
+<p class="cl">チェックは、この端末のこのブラウザの中にだけ残ります（ほかの端末やほかの人には共有されません。ブラウザの設定によっては残りません）。</p>
+<article class="card"><h3>独身（扶養する家族なし）</h3>
+<p class="papers"><b>会社に出す紙：</b>扶養控除等（異動）申告書／基礎控除申告書（4つ兼用の申告書）／保険料控除申告書（保険などがある人）</p>
+<ul class="chk">
+<li><label><input type="checkbox" id="c1"><span>扶養控除等（異動）申告書：家族がいなくても出す（上の段だけ書く）。出さないと税額表の乙欄になる</span></label></li>
+<li><label><input type="checkbox" id="c2"><span>基礎控除などを兼ねた4つ兼用の申告書：基礎控除の欄を書く（出し忘れると基礎控除が受けられない）</span></label></li>
+<li><label><input type="checkbox" id="c3"><span>保険料控除申告書：生命保険・地震保険・iDeCoなどの控除証明書をつける</span></label></li>
+<li><label><input type="checkbox" id="c4"><span>医療費控除・ふるさと納税（ワンストップ以外）は年末調整では戻らない → 確定申告</span></label></li>
+</ul></article>
+<article class="card"><h3>共働き（もし結婚したら）</h3>
+<p class="papers"><b>会社に出す紙：</b>扶養控除等（異動）申告書／4つ兼用の申告書の「配偶者控除等申告書」の段</p>
+<ul class="chk">
+<li><label><input type="checkbox" id="c5"><span>4つ兼用の申告書：配偶者の本年中の合計所得金額の見積額を書く（改正後の給与所得控除で計算）</span></label></li>
+<li><label><input type="checkbox" id="c6"><span>配偶者の給与収入 136万円以下＝配偶者控除／136万円超207万円以下＝配偶者特別控除／207万円超＝なし</span></label></li>
+<li><label><input type="checkbox" id="c7"><span>夫婦がお互いに配偶者特別控除を受けることはできない</span></label></li>
+<li><label><input type="checkbox" id="c8"><span>見積もりが変わったら、源泉徴収票が出る前（1月中）なら、会社にやり直してもらえることがある。間に合わなければ確定申告</span></label></li>
+</ul></article>
+<article class="card"><h3>子育て（もし子どもが生まれたら）</h3>
+<p class="papers"><b>会社に出す紙：</b>扶養控除等（異動）申告書（B欄・住民税に関する事項）／保険料控除申告書の☆欄／19〜22歳で子の給与収入が136万円超なら4つ兼用の申告書の「特定親族特別控除申告書」の段</p>
+<ul class="chk">
+<li><label><input type="checkbox" id="c9"><span>15歳以下：所得税の扶養控除はないが、扶養控除等申告書の「住民税に関する事項」に書く</span></label></li>
+<li><label><input type="checkbox" id="c10"><span>16〜18歳：B欄・一般の控除対象扶養親族（38万円）</span></label></li>
+<li><label><input type="checkbox" id="c11"><span>19〜22歳：子の給与収入136万円以下＝特定扶養親族（63万円）／136万円超197万円以下＝特定親族特別控除</span></label></li>
+<li><label><input type="checkbox" id="c12"><span>保険料控除申告書の☆欄（23歳未満の扶養親族）を書く</span></label></li>
+</ul></article>
+<article class="card"><h3>親の扶養（もし親の面倒を見ることになったら）</h3>
+<p class="papers"><b>会社に出す紙：</b>扶養控除等（異動）申告書 B欄（70歳以上なら「老人扶養親族」、同居なら「同居老親等」）</p>
+<ul class="chk">
+<li><label><input type="checkbox" id="c13"><span>扶養控除等申告書 B欄：親の所得が62万円以下（公的年金だけなら65歳以上で172万円以下）</span></label></li>
+<li><label><input type="checkbox" id="c14"><span>70歳未満＝一般（38万円）／70歳以上＝老人（48万円）／70歳以上で同居＝同居老親等（58万円）</span></label></li>
+<li><label><input type="checkbox" id="c15"><span>別居の親は、生活費の送金などで生計を一にしていることが条件。老人ホームに入ると同居には当たらない</span></label></li>
+<li><label><input type="checkbox" id="c16"><span>年金は「収入」と「所得」が別。遺族年金は非課税で判定に含めない</span></label></li>
+</ul></article>
+</section>
+
+<section id="table">
+<h2>② 令和8年分の数字 早見表</h2>
+<p>所得税の数字です（住民税と社会保険の線は別で、ここには入れていません）。年齢は12月31日の時点です。「出典」は国税庁・総務省のページが開きます。</p>
+<div class="tbl"><table><tr><th>項目</th><th>令和8年分（所得税）</th><th>出典</th></tr><tr><td class="k">基礎控除</td><td>最大104万円（本人の合計所得489万円以下＝給与だけなら収入665万5,556円以下）。それを超えると67万円・62万円</td><td class="src"><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/102.pdf" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">給与所得控除</td><td>最低74万円（令和8・9年分の特例を含む）</td><td class="src"><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">扶養に入れる線（家族の所得）</td><td>所得62万円以下（給与だけなら収入136万円以下）</td><td class="src"><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">配偶者控除</td><td>配偶者の給与収入136万円以下（本人の合計所得1,000万円以下）</td><td class="src"><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/106.pdf" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">配偶者特別控除</td><td>配偶者の給与収入136万円超207万円以下（段階的に減る）</td><td class="src"><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/106.pdf" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">子 16〜18歳（一般の扶養）</td><td>38万円（子の給与収入136万円以下）</td><td class="src"><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">子 19〜22歳（特定扶養）</td><td>63万円（子の給与収入136万円以下）</td><td class="src"><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">特定親族特別控除（19〜22歳の子）</td><td>子の給与収入136万円超197万円以下（最高63万円・段階的に減る）</td><td class="src"><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/106.pdf" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">親 70歳未満（一般）</td><td>38万円（親の所得62万円以下）</td><td class="src"><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">親 70歳以上（老人）</td><td>48万円（親の所得62万円以下）</td><td class="src"><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">親 70歳以上・同居（同居老親等）</td><td>58万円（本人か配偶者の父母などで、いつも同居している場合）</td><td class="src"><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">生命保険料控除</td><td>新制度で1つ最高4万円・3つ合わせて最高12万円（23歳未満の扶養親族がいる人の一般の生命保険料は、令和8・9年分 最高6万円）</td><td class="src"><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/102.pdf" target="_blank" rel="noopener noreferrer">出典</a></td></tr><tr><td class="k">ふるさと納税</td><td>自己負担2,000円（上限額の範囲内なら）。ワンストップは5自治体まで。確定申告をすると無効</td><td class="src"><a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/procedure.html" target="_blank" rel="noopener noreferrer">出典</a></td></tr></table></div>
+</section>
+
+<section id="cal">
+<h2>③ 1年のカレンダー（令和8年分）</h2>
+<p>会社の書類の締切は、会社が決めます。会社から聞いた日をPDFの欄に書いておくと、忘れにくくなります。</p>
+<div class="tbl"><table><tr><th>時期</th><th>すること</th></tr><tr><td class="k">10月〜11月ごろ</td><td>保険会社などから控除証明書が届く／会社から年末調整の書類が配られる（締切は会社が決める）</td></tr><tr><td class="k">12月</td><td>年末調整（その年最後の給与のとき）</td></tr><tr><td class="k">1月</td><td>会社から源泉徴収票を受け取る（1月末まで）。見積もりが変わったときのやり直しは、源泉徴収票が出る前なら会社に頼めることがある。間に合わなければ確定申告</td></tr><tr><td class="k">2027年2月16日〜3月15日</td><td>令和8年分の確定申告</td></tr><tr><td class="k">2027年1月1日から5年間</td><td>還付申告（医療費控除・ふるさと納税のワンストップ以外など）</td></tr></table></div>
+</section>
+
+<section id="contact">
+<h2>④ 確認先の一覧</h2>
+<p>聞く前に、気になっている章と、聞きたいことを1行で書いておくと話が早く進みます。電話番号と受付時間は変わることがあるので、公式のページで確かめてください。</p>
+<ul class="links"><li><strong>税務署</strong><small>面接相談は、所轄の税務署に電話で予約してから行く</small><small><a href="https://www.nta.go.jp/about/organization/access/map.htm" target="_blank" rel="noopener noreferrer">国税庁 税務署の所在地などを知りたい方</a></small></li><li><strong>国税の電話相談センター</strong><small>番号と受付時間は、国税庁のページで確かめる</small><small><a href="https://www.nta.go.jp/taxes/shiraberu/sodan/denwa-sodan/index.htm" target="_blank" rel="noopener noreferrer">国税庁 電話相談センター</a></small></li><li><strong>勤務先の担当部署</strong><small>会社の締切・書類の出し方・やり直しができるか</small></li><li><strong>ふるさと納税の寄附先の自治体</strong><small>ワンストップ特例の申請書の期限・出し方</small><small><a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/procedure.html" target="_blank" rel="noopener noreferrer">総務省 ふるさと納税の流れ</a></small></li></ul>
+<h3>本書の数字を確かめたページ（確認日 2026年12月22日）</h3>
+<ul class="links"><li><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/102.pdf" target="_blank" rel="noopener noreferrer">令和8年分 年末調整のしかた（昨年と比べて変わった点）</a><small>国税庁／https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/102.pdf</small></li><li><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/105.pdf" target="_blank" rel="noopener noreferrer">令和8年分 扶養控除等申告書の書き方</a><small>国税庁／https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/105.pdf</small></li><li><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/106.pdf" target="_blank" rel="noopener noreferrer">令和8年分 基礎控除申告書・配偶者控除等申告書などの書き方</a><small>国税庁／https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/106.pdf</small></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener noreferrer">No.1410 給与所得控除</a><small>国税庁／https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm</small></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm" target="_blank" rel="noopener noreferrer">No.1180 扶養控除</a><small>国税庁／https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm</small></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm" target="_blank" rel="noopener noreferrer">No.2030 還付申告</a><small>国税庁／https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm</small></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm" target="_blank" rel="noopener noreferrer">No.7411 源泉徴収票の提出範囲など</a><small>国税庁／https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm</small></li><li><a href="https://www.nta.go.jp/publication/pamph/koho/campaign/r9/Feb/01.htm" target="_blank" rel="noopener noreferrer">令和8年分の確定申告の案内</a><small>国税庁／https://www.nta.go.jp/publication/pamph/koho/campaign/r9/Feb/01.htm</small></li></ul>
+</section>
+
+</main>
+<footer><div class="wrap">
+<div class="std">公式LINEでできること：① 特典の受け取り　② 本の使い方・特典の受け取り・誤記のご連絡・相談先のご案内（受付フォームをご案内します）。※ 税額や申告の個別の判断（控除を受けられるか・いくら戻るか・扶養に入れられるか等）にはお答えしていません。年収・源泉徴収票の中身・家族の収入・マイナンバー・会社名は送らないでください。</div>
+<p>著者は税理士ではありません。この特典は本書の補足資料で、一般的な情報です。個別の税務相談ではありません。ご自身の場合にどうなるかは、税務署か国税の電話相談センターで確かめてください。数字は令和8年分（2026年分）の所得税のもので、2026年12月22日に国税庁などの公式の資料で確かめました。住民税と社会保険は扱っていません。</p>
+<p>制度は変わることがあります。手続きの前に、公式のページで最新の情報を確かめてください。</p>
+<p>この特典は本書の補足資料です。受け取りは任意です。特典の配布方法は、予告なく変更・終了する場合があります。</p>
+</div></footer>
+<script>
+(function(){
+  var KEY='kaishain-setsuzei-checks-v1';
+  var boxes=[].slice.call(document.querySelectorAll('#family input[type=checkbox]'));
+  var out=document.getElementById('done');
+  var saved={};
+  try{ saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ saved={}; }
+  function count(){ var n=boxes.filter(function(b){return b.checked;}).length; out.textContent=n+' / '+boxes.length; }
+  function save(){ var o={}; boxes.forEach(function(b){ if(b.checked) o[b.id]=1; }); try{ localStorage.setItem(KEY, JSON.stringify(o)); }catch(e){} }
+  boxes.forEach(function(b){ if(saved[b.id]) b.checked=true; b.addEventListener('change', function(){ count(); save(); }); });
+  document.getElementById('reset').addEventListener('click', function(){
+    if(!window.confirm('チェックをすべて外しますか？')) return;
+    boxes.forEach(function(b){ b.checked=false; }); count(); save();
+  });
+  count();
+})();
+</script>
+</body>
+</html>
